@@ -1,8 +1,8 @@
 # Henrique Bravi Joceli
 
-Desenvolvedor Backend | Engenharia de Dados & Confiabilidade (SRE)
+Desenvolvedor Backend | Java 21 | Bancos de Dados Relacionais & SRE
 
-Focado no desenvolvimento de sistemas backend em Java 21, modelagem e otimização de bancos de dados relacionais (PostgreSQL e Oracle) e automação de infraestrutura e pipelines de CI/CD.
+Desenvolvo aplicações backend, APIs e automações com foco em integridade de dados, código limpo e entrega contínua. Com base sólida em sustentação de ambientes críticos e bancos de dados (PostgreSQL e Oracle), construo sistemas pensando desde a modelagem relacional até a estabilidade em produção.
 
 ---
 
@@ -34,5 +34,5 @@ Focado no desenvolvimento de sistemas backend em Java 21, modelagem e otimizaç�
 ### Contato
 
 - **Portfólio:** [henriquejoceli.github.io](https://henriquejoceli.github.io/)
-- **LinkedIn:** [linkedin.com/in/henrique-bravi-joceli-090194145](https://www.linkedin.com/in/henrique-bravi-joceli-090194145/)
+- **LinkedIn:** [linkedin.com/in/henrique-bravi-joceli](https://www.linkedin.com/in/henrique-bravi-joceli/)
 - **GitHub:** [github.com/henriquejoceli](https://github.com/henriquejoceli)
